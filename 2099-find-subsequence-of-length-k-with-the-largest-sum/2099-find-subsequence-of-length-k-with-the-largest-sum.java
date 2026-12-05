@@ -1,6 +1,5 @@
 class Solution {
     public int[] maxSubsequence(int[] nums, int k) {
-
         int n = nums.length;
         int[][] arr = new int[n][2];
 
@@ -8,7 +7,6 @@ class Solution {
             arr[i][0] = nums[i];
             arr[i][1] = i;
         }
-
         Arrays.sort(arr, (a, b) -> b[0] - a[0]);
 
         int[][] selected = new int[k][2];
@@ -16,7 +14,6 @@ class Solution {
         for (int i = 0; i < k; i++) {
             selected[i] = arr[i];
         }
-
         Arrays.sort(selected, (a, b) -> a[1] - b[1]);
 
         int[] ans = new int[k];
