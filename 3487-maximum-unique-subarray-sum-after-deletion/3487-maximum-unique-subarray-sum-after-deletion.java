@@ -13,7 +13,9 @@ class Solution {
                 set.add(i);
             }
         }
-
-        return sum == 0 ? nev_max : sum;
+        if (sum == 0) {
+            return nev_max;
+        }
+        return sum;
     }
 }
