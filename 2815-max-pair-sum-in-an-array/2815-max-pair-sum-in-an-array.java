@@ -8,8 +8,8 @@ class Solution {
             arr[i][0] = nums[i];
             arr[i][1] = val;
         }
-
         Arrays.sort(arr, (a, b) -> a[1] - b[1]);
+
         int total_max = -1;
         int max1 = -1;
         int max2 = -1;
@@ -20,10 +20,12 @@ class Solution {
                 if (arr[i][0] > max1) {
                     max2 = max1;
                     max1 = arr[i][0];
-                } else if (arr[i][0] > max2) {
+                } 
+                else if (arr[i][0] > max2) {
                     max2 = arr[i][0];
                 }
-            } else {
+            }
+            else {
                 if (max2 != -1) {
                     total_max = Math.max(total_max, max1 + max2);
                     }
