@@ -229,6 +229,7 @@
 | [2446-determine-if-two-events-have-conflict](https://github.com/Shadab-Alam29/LeetCode/tree/main/2446-determine-if-two-events-have-conflict/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Shadab-Alam29/LeetCode/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/Shadab-Alam29/LeetCode/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/Shadab-Alam29/LeetCode/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Shadab-Alam29/LeetCode/tree/main/2511-maximum-enemy-forts-that-can-be-captured/) | Easy |
 | [2540-minimum-common-value](https://github.com/Shadab-Alam29/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Shadab-Alam29/LeetCode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -414,6 +415,7 @@
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Shadab-Alam29/LeetCode/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Shadab-Alam29/LeetCode/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/Shadab-Alam29/LeetCode/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/Shadab-Alam29/LeetCode/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/Shadab-Alam29/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 | [2670-find-the-distinct-difference-array](https://github.com/Shadab-Alam29/LeetCode/tree/main/2670-find-the-distinct-difference-array/) | Easy |
 | [2729-check-if-the-number-is-fascinating](https://github.com/Shadab-Alam29/LeetCode/tree/main/2729-check-if-the-number-is-fascinating/) | Easy |
@@ -1021,6 +1023,7 @@
 | [2418-sort-the-people](https://github.com/Shadab-Alam29/LeetCode/tree/main/2418-sort-the-people/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Shadab-Alam29/LeetCode/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/Shadab-Alam29/LeetCode/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/Shadab-Alam29/LeetCode/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shadab-Alam29/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2578-split-with-minimum-sum](https://github.com/Shadab-Alam29/LeetCode/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Shadab-Alam29/LeetCode/tree/main/2587-rearrange-array-to-maximize-prefix-score/) | Medium |
