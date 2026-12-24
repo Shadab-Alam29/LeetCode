@@ -1,26 +1,26 @@
 class Solution {
     public int incremovableSubarrayCount(int[] nums) {
-        int n = nums.length;
-        int ans = 0;
-        for (int i = 0; i < n; i++) {
-            for (int j = i; j < n; j++) {
-                boolean flag = true;
-                int prev = -1;
-                for (int k = 0; k < n; k++) {
+        int n = nums.length ;
+        int ans = 0 ;
+        for ( int i = 0 ; i < n ; i++ ) {
+            for ( int j = i ; j < n ; j++ ) {
+                boolean flag = true ;
+                int prev = -1 ;
+                for ( int k = 0 ; k < n ; k++ ) {
                     if (k >= i && k <= j) {
-                        continue;
+                        continue ;
                     }
-                    if (prev != -1 && nums[prev] >= nums[k]) {
-                        flag = false;
-                        break;
+                    if ( prev != -1 && nums[prev] >= nums[k] ) {
+                        flag = false ;
+                        break ;
                     }
-                    prev = k;
+                    prev = k ;
                 }
-                if (flag) {
-                    ans++;
+                if ( flag ) {
+                    ans++ ;
                 }
             }
         }
-        return ans;
+        return ans ;
     }
 }
